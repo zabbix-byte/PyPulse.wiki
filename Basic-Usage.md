@@ -72,3 +72,7 @@ baseapp
     ├── home.py
     └── hacker.py
 ```
+- Registering an Application: To include an application in your project, open the project's settings file and add the following line. Make sure to place this line under the 'Setting Applications' section, typically found as `# Setting Applications` in the settings file.
+```py
+Aplication.SetAplication('mymodule')
+```
