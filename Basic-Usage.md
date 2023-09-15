@@ -1,7 +1,26 @@
 **Basic Usage** 💡
 
-### Configure your project 🔧
+### Configure your Project 🔧
 After creating your project, you'll encounter a file named "project_name.py." Inside this file, you'll find multiple configuration sections. To run the application, simply execute this file.
+
+Base Project structure:
+```sql
+project_name
+├── baseapp
+│    ├── domain
+│    │   └── user.py
+│    └── views
+│        ├── base.js
+│        └── hacker.py
+├── static
+│   ├── home.py
+│   └── base.css
+└── templates
+│   ├── home.py
+│   └── hacker.py
+├── project_name.py
+└── window_logo.ico
+```
 
 Example of setting file:
 ```py
@@ -52,5 +71,4 @@ baseapp
 └── views
     ├── home.py
     └── hacker.py
- 
 ```
