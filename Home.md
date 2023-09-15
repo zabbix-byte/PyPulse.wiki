@@ -6,8 +6,8 @@
 - #### [Introduction](https://github.com/zabbix-byte/PyPulse/wiki/Introduction) 🌟
 - #### [Kick-Start](https://github.com/zabbix-byte/PyPulse/wiki/Kick-Start) 🚀
 - #### [Usage](#about) 🚀
-  -  ##### [Basic Usage](#about) 📝
-  -  ##### [Advanced Usage](#about) 🌟
+  -  ##### [Basic Usage](https://github.com/zabbix-byte/PyPulse/wiki/Basic-Usage) 📝
+  -  ##### [Advanced Usage](https://github.com/zabbix-byte/PyPulse/wiki/Advanced-Usage) 🌟
 - #### [Examples](#about) 💡
   -  ##### [Hello Word Project](https://github.com/zabbix-byte/PyPulse-HelloWord-Project) 🌟
 
