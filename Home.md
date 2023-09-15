@@ -15,7 +15,7 @@
 
 ### Table of Contents 📋
 - #### [Introduction](https://github.com/zabbix-byte/PyPulse/wiki/Introduction) 🌟
-- #### [Quick-Start](https://github.com/zabbix-byte/PyPulse/wiki/Kick-Start) 🚀
+- #### [Quick Start](https://github.com/zabbix-byte/PyPulse/wiki/Quick-Start) 🚀
 - #### [Usage](#about) 🚀
   -  ##### [Basic Usage](https://github.com/zabbix-byte/PyPulse/wiki/Basic-Usage) 📝
   -  ##### [Advanced Usage](https://github.com/zabbix-byte/PyPulse/wiki/Advanced-Usage) 🌟
