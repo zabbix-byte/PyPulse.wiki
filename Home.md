@@ -5,4 +5,18 @@
 ### Table of Contents 📋
 - #### [Introduction](https://github.com/zabbix-byte/PyPulse/wiki/Introduction) 🌟
 - #### [Kick-Start](https://github.com/zabbix-byte/PyPulse/wiki/Kick-Start) 🚀
-- #### [Usage](#about)
+- #### [Usage](#about) 🚀
+  -  ##### [Basic Usage](#about) 📝
+  -  ##### [Advanced Usage](#about) 🌟
+- #### [Examples](#about) 💡
+  -  ##### [Hello Word Project](https://github.com/zabbix-byte/PyPulse-HelloWord-Project) 🌟
+
+### Contributing 🤝
+We welcome contributions from the community. If you'd like to contribute to mytool, please follow these guidelines:
+
+- Fork the repository.
+- Make your changes.
+- Submit a pull request.
+
+### License 📝
+PyPulse is licensed under the MIT License. See the [LICENSE](https://github.com/zabbix-byte/PyPulse/blob/main/LICENSE) file for details.
