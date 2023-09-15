@@ -49,8 +49,8 @@ Applications in a PyPulse project work as modular components that help you organ
 baseapp
 ├── domain
 │   └── user.py
-├── views
-│   ├── home.py
-|   └── hacker.py
-└── 
+└── views
+    ├── home.py
+    └── hacker.py
+ 
 ```
