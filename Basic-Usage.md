@@ -39,7 +39,7 @@ APP_SETTINGS = {
 browser = Window.LoadBrowser(**APP_SETTINGS)
 ```
 
-### How Aplications in your project works
+### Exploring How Applications Work in Your Project 🏗️
 
 Applications in a PyPulse project work as modular components that help you organize and manage different parts of your web application.
 
