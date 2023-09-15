@@ -1,4 +1,15 @@
-**PyPulse wiki** 💡
+<div align="center">
+
+```plaintext
+██████╗ ██╗   ██╗██████╗ ██╗   ██╗██╗     ███████╗███████╗
+██╔══██╗╚██╗ ██╔╝██╔══██╗██║   ██║██║     ██╔════╝██╔════╝
+██████╔╝ ╚████╔╝ ██████╔╝██║   ██║██║     ███████╗█████╗  
+██╔═══╝   ╚██╔╝  ██╔═══╝ ██║   ██║██║     ╚════██║██╔══╝  
+██║        ██║   ██║     ╚██████╔╝███████╗███████║███████╗
+╚═╝        ╚═╝   ╚═╝      ╚═════╝ ╚══════╝╚══════╝╚══════╝
+```
+
+</div>
 
 🌟 Welcome to the documentation for PyPulse! PyPulse is an open-source project that simplifies the creation of desktop applications based on Chromium, using a template-based architecture. Whether you're building a web-based desktop app, a custom browser, or need to embed web content into your Python application, PyPulse provides an easy and efficient way to get started.
 
