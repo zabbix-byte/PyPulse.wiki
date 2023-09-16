@@ -58,6 +58,9 @@ APP_SETTINGS = {
 browser = Window.LoadBrowser(**APP_SETTINGS)
 ```
 
+---
+
+
 ### Exploring How Applications Work in Your Project 🏗️
 
 Applications in a PyPulse project work as modular components that help you organize and manage different parts of your web application.
@@ -76,6 +79,10 @@ baseapp
 ```py
 Aplication.SetAplication('mymodule')
 ```
+
+
+---
+
 
 ### Exploring How Views Works 🔍📚
 In PyPulse, a view is a Python function view that takes a web request and returns a web response. Views are a fundamental part of PyPulse architecture and are responsible for handling the logic of your web application. They determine what data to display, what template to render, and how to respond to user interactions.
@@ -111,6 +118,10 @@ No matter where you place the view, as long as it's adorned with the `@view(name
 def test(request, parameter_1, parameter_2):
     return RenderTemplate('home.html')
 ```
+
+
+---
+
 
 ### Exploring How Templates Works 📝🧐
 In PyPulse, templates are a fundamental part of the framework's architecture and are used to generate dynamic HTML content that is sent as a response to a user's request. Templates allow you to separate the presentation layer (HTML) from the business logic layer (Python code), promoting code reusability and maintainability. Here's an overview of how templates work in PyPulse:
@@ -181,6 +192,10 @@ def my_view(request):
 <link rel="stylesheet" type="text/css" href="/base.css">
 ```
 - More info about the templating here [Jinja2](https://jinja.palletsprojects.com/en/3.1.x/)
+
+
+---
+
 
 ### Exploring How Redirection Works 🔄🧐
 In PyPulse, redirection leads to another view. To achieve this redirection, you must pass the `path_trigger` to specify the destination view.
