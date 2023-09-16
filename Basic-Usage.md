@@ -103,6 +103,6 @@ def home(request):
 
     return RenderTemplate('home.html', {'user_type': user.type})
 ```
-No matter where you place the view, as long as it's adorned with the "@view(name='name', path_trigger='path')" decorator, the view will be automatically registered within the application.
+No matter where you place the view, as long as it's adorned with the `@view(name='name', path_trigger='path')` decorator, the view will be automatically registered within the application.
 
 
