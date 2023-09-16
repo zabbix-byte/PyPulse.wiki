@@ -171,7 +171,7 @@ def my_view(request):
 - Static Files: To specify the location for your static, navigate to your project's configuration and modify the `STATIC_PATH` variable.
 - Here's an example of how to reference a static file
 ```html
-<link rel="stylesheet" type="text/css" href="base.css">
+<link rel="stylesheet" type="text/css" href="/base.css">
 ```
 - More info about the templating here [Jinja2](https://jinja.palletsprojects.com/en/3.1.x/)
 
