@@ -105,6 +105,13 @@ def home(request):
 ```
 No matter where you place the view, as long as it's adorned with the `@view(name='name', path_trigger='path')` decorator, the view will be automatically registered within the application.
 
+- Adding parameters to views
+```py
+@view(name='test', path_trigger='/test/<str:parameter_1>/<float:parameter_2>/')
+def test(request, parameter_1, parameter_2):
+    return RenderTemplate('home.html')
+```
+
 ### Exploring How Templates Works 📝🧐
 In PyPulse, templates are a fundamental part of the framework's architecture and are used to generate dynamic HTML content that is sent as a response to a user's request. Templates allow you to separate the presentation layer (HTML) from the business logic layer (Python code), promoting code reusability and maintainability. Here's an overview of how templates work in PyPulse:
 
