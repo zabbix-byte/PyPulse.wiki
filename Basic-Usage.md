@@ -105,4 +105,72 @@ def home(request):
 ```
 No matter where you place the view, as long as it's adorned with the `@view(name='name', path_trigger='path')` decorator, the view will be automatically registered within the application.
 
+### Exploring How Templates Works 📝🧐
+In PyPulse, templates are a fundamental part of the framework's architecture and are used to generate dynamic HTML content that is sent as a response to a user's request. Templates allow you to separate the presentation layer (HTML) from the business logic layer (Python code), promoting code reusability and maintainability. Here's an overview of how templates work in PyPulse:
 
+- To specify the location for your templates, navigate to your project's configuration and modify the `TEMPLATE_PATH` variable.
+- Template Files: PyPulse templates are typically stored in separate HTML files with a .html extension.
+- Template Language: PyPulse use [Jinja2](https://jinja.palletsprojects.com/en/3.1.x/), which is a simplified and secure way to embed Python-like code within HTML templates. You can use template tags and filters to perform various operations within the templates. For example, you can use tags to loop through data, conditionally render content, or include other templates.
+
+```html
+<!-- Example PyPulse template -->
+<h1>{{ page_title }}</h1>
+<ul>
+    {% for item in items %}
+        <li>{{ item }}</li>
+    {% endfor %}
+</ul>
+```
+
+- Context: Views in PyPulse pass a context dictionary to templates. This context contains data that can be accessed within the template. You can pass variables, objects, and query results to the template through the context.
+
+```py
+from pypulse.View import view
+from pypulse.Template import RenderTemplate
+
+@view(name='my_view_name', path_trigger='my_path')
+def my_view(request):
+    items = ['Item 1', 'Item 2', 'Item 3']
+    context = {
+        'page_title': 'My Page',
+        'items': items,
+    }
+    return RenderTemplate('my_template.html', context)
+```
+
+- Rendering Templates: Views render templates using the render function, passing the request object, template file name, and context dictionary as parameters. The render function processes the template, substitutes the template tags with data from the context, and generates the final HTML response.
+- Template Inheritance: PyPulse templates support template inheritance, allowing you to create a base template with a common layout and structure and then extend or override specific sections in child templates. This promotes code reuse and consistency in your application's UI.
+
+```html
+<!-- Base template (base.html) -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{% block title %}{% endblock %}</title>
+</head>
+<body>
+    <div class="container">
+        {% block content %}{% endblock %}
+    </div>
+</body>
+</html>
+```
+
+```html
+<!-- Child template (child.html) -->
+{% extends "base.html" %}
+
+{% block title %}Child Template{% endblock %}
+
+{% block content %}
+<p>This is content specific to the child template.</p>
+{% endblock %}
+```
+
+- Template Tags and Filters: PyPulse with [Jinja2](https://jinja.palletsprojects.com/en/3.1.x/) provides a variety of built-in template tags and filters that you can use to perform common tasks within templates. Template tags allow you to control logic, while filters enable you to manipulate and format data.
+- Static Files: To specify the location for your static, navigate to your project's configuration and modify the `STATIC_PATH` variable.
+- Example of how to call a static file
+```html
+<link rel="stylesheet" type="text/css" href="base.css">
+```
+- More info about the templating here [Jinja2](https://jinja.palletsprojects.com/en/3.1.x/)
