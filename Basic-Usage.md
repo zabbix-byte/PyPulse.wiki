@@ -76,3 +76,33 @@ baseapp
 ```py
 Aplication.SetAplication('mymodule')
 ```
+
+### Exploring How Views Works 🔍📚
+In PyPulse, a view is a Python function view that takes a web request and returns a web response. Views are a fundamental part of PyPulse architecture and are responsible for handling the logic of your web application. They determine what data to display, what template to render, and how to respond to user interactions.
+
+Here are some key points about views in PyPulse:
+1. Request Handling: Views receive HTTP requests from clients (usually web browsers) and process those requests. They contain the logic to handle various HTTP methods like GET, POST, PUT, DELETE, etc.
+2. Business Logic: Views encapsulate the business logic of your application. This can include database queries, calculations, form processing, and more.
+3. Templates: In many cases, views use templates to generate HTML responses. They pass data to the templates, which are responsible for rendering the final HTML that gets sent to the client.
+4. URL Routing: Views are connected to URLs through the URL dispatcher, that is set in the decorator.
+
+Here's an example of a simple function-based view in PyPulse:
+
+```py
+from pypulse.View import view
+from pypulse.Template import RenderTemplate
+from baseapp.domain import User
+
+@view(name='home', path_trigger='/')
+def home(request):
+    user = User(type='Programmmer')
+
+    if request.get('method') == 'POST':
+        # your logic
+        pass
+
+    return RenderTemplate('home.html', {'user_type': user.type})
+```
+No matter where you place the view, as long as it's adorned with the "@view(name='name', path_trigger='path')" decorator, the view will be automatically registered within the application.
+
+
