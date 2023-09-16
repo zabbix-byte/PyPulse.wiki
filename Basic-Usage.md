@@ -174,3 +174,18 @@ def my_view(request):
 <link rel="stylesheet" type="text/css" href="base.css">
 ```
 - More info about the templating here [Jinja2](https://jinja.palletsprojects.com/en/3.1.x/)
+
+### Exploring How Redirection Works 🔄🧐
+In PyPulse, redirection leads to another view. To achieve this redirection, you must pass the `path_trigger` to specify the destination view.
+- Example of redirection
+```py
+@view(name='home', path_trigger='/')
+def home(request):
+    user = User(type='Programmmer')
+    
+    if request.get('method') == 'POST':
+        return Redirect('/hacker')
+
+    return RenderTemplate('home.html', {'user_type': user.type, 'path': '/'})
+```
+
