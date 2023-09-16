@@ -169,7 +169,7 @@ def my_view(request):
 
 - Template Tags and Filters: PyPulse with [Jinja2](https://jinja.palletsprojects.com/en/3.1.x/) provides a variety of built-in template tags and filters that you can use to perform common tasks within templates. Template tags allow you to control logic, while filters enable you to manipulate and format data.
 - Static Files: To specify the location for your static, navigate to your project's configuration and modify the `STATIC_PATH` variable.
-- Example of how to call a static file
+- Here's an example of how to reference a static file
 ```html
 <link rel="stylesheet" type="text/css" href="base.css">
 ```
