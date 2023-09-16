@@ -20,7 +20,7 @@
   -  ##### [Basic Usage](https://github.com/zabbix-byte/PyPulse/wiki/Basic-Usage) 📝
   -  ##### [Advanced Usage](https://github.com/zabbix-byte/PyPulse/wiki/Advanced-Usage) 🌟
 - #### [Examples](#about) 💡
-  -  ##### [Hello World Project](https://github.com/zabbix-byte/PyPulse-HelloWord-Project) 🌟
+  -  ##### [Hello World Project](https://github.com/zabbix-byte/PyPulse-HelloWorld-Project) 🌟
 
 ### Contributing 🤝
 We welcome contributions from the community. If you'd like to contribute to mytool, please follow these guidelines:
