@@ -112,7 +112,7 @@ def home(request):
 ```
 No matter where you place the view, as long as it's adorned with the `@view(name='name', path_trigger='path')` decorator, the view will be automatically registered within the application.
 
-- Adding parameters to views
+- Adding parameters to views, accepted types `[str, float, int]`
 ```py
 @view(name='test', path_trigger='/test/<str:parameter_1>/<float:parameter_2>/')
 def test(request, parameter_1, parameter_2):
