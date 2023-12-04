@@ -21,6 +21,7 @@
   -  ##### [Advanced Usage](https://github.com/zabbix-byte/PyPulse/wiki/Advanced-Usage) 🌟
 - #### [Examples](#about) 💡
   -  ##### [Hello World Project](https://github.com/zabbix-byte/PyPulse-HelloWorld-Project) 🌟
+  -  ##### [To Do App](https://github.com/limbocingo/pypulse-todo) 📝
 
 ### Contributing 🤝
 We welcome contributions from the community. If you'd like to contribute to mytool, please follow these guidelines:
