@@ -9,3 +9,5 @@ pip install python-pulse
 ```bash
 pypulse-manage --create_project YourProjectName
 ```
+---
+Next step [Basic Usage](https://github.com/zabbix-byte/PyPulse/wiki/Basic-Usage)
