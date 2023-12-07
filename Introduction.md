@@ -9,3 +9,6 @@
 - 📖 **Open Source**: PyPulse is licensed under the MIT License, so you can use it freely in your projects, whether they are open source or proprietary.
 
 - 🌐 **Cross-Platform**: PyPulse supports multiple platforms, including Windows, macOS, and Linux, ensuring your app can reach a wide audience.
+
+---
+Next step [Quick Start](https://github.com/zabbix-byte/PyPulse/wiki/Quick-Start)
