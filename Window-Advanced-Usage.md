@@ -1,4 +1,4 @@
-**Advanced Usage** 💡
+**Window Advanced Usage** 💡
 
 ### Title bar customization 🎨🔧
 
