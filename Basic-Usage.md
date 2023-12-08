@@ -217,3 +217,6 @@ def home(request):
     return RenderTemplate('home.html', {'user_type': user.type, 'path': '/'})
 ```
 
+---
+Next steps:
+- [Window Advanced Usage](https://github.com/zabbix-byte/PyPulse/wiki/Window-Advanced-Usage)
