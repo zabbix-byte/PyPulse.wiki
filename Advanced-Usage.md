@@ -1,1 +1,4 @@
-Advanced Usage
+**Advanced Usage** 💡
+
+### Title bar customization 🎨🔧
+
