@@ -1,4 +1,5 @@
 **Advanced Usage** 💡
+
 Advanced functions for your window. More will be added in the future.
 
 # Border less 🪟
