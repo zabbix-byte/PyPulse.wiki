@@ -1,7 +1,7 @@
 **Advanced Usage** 💡
 Advanced functions for your window. More will be added in the future.
 
-# Border less
+# Border less 🪟
 
 If you want to remove the title bar from your window, add the next to your configuration:
 ```python
