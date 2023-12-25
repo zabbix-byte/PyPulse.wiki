@@ -1,4 +1,4 @@
- **Advanced Usage** 💡
+ **Backend Advanced Usage** 💡
 
 Pypulse is equipped with the capability to seamlessly connect to a backend API and facilitate integration in the most straightforward manner possible.
 
