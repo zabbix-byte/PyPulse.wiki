@@ -220,4 +220,4 @@ def home(request):
 ---
 Next steps:
 - [Window Advanced Usage](https://github.com/zabbix-byte/PyPulse/wiki/Window-Advanced-Usage)
-- [Advanced Usage](https://github.com/zabbix-byte/PyPulse/wiki/Advanced-Usage)
+- [Backend Advanced Usage](https://github.com/zabbix-byte/PyPulse/wiki/Backend-Advanced-Usage)
