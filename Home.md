@@ -18,7 +18,7 @@
 - #### [Quick Start](https://github.com/zabbix-byte/PyPulse/wiki/Quick-Start) 🚀
 - #### [Usage](#about) 🚀
   -  ##### [Basic Usage](https://github.com/zabbix-byte/PyPulse/wiki/Basic-Usage) 📝
-  -  ##### [Advanced Usage](https://github.com/zabbix-byte/PyPulse/wiki/Advanced-Usage) 🌟
+  -  ##### [Backend Advanced Usage](https://github.com/zabbix-byte/PyPulse/wiki/Backend-Advanced-Usage) 🌟
   -  ##### [Window Advanced Usage](https://github.com/zabbix-byte/PyPulse/wiki/Window-Advanced-Usage) 🌟
 - #### [Examples](#about) 💡
   -  ##### [Hello World Project](https://github.com/zabbix-byte/PyPulse-HelloWorld-Project) 🌟
