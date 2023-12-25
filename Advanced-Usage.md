@@ -27,7 +27,7 @@ Aplication.SetAplication("baseapp")
 
 # Application window settings
 APP_SETTINGS = {
-    "title": "Talk with Cletus Spuckler",
+    "title": "YourApp",
     "debug": False,
     "debug_file_name": "debug.log",
     "window_size_x": 500,
