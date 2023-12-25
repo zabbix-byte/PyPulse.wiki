@@ -149,7 +149,9 @@ def logout(request):
         logout()
     return Redirect("/login")
 ```
-
+- login
+- logout
+- ***register
 # Models 🚀
 Models serve as the interface for interacting with data.
 
