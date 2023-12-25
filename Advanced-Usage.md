@@ -86,3 +86,66 @@ These parameters are employed to customize the backend according to the API requ
 - LOGIN_TOKEN_KEY
 - CHECK_AUTH_URL
 - AUTH_FAIL_STATUS_CODE
+
+#  Auth methods 🔒
+### Token 🔑
+The `CHECK_AUTH_URL` configuration must be set in YourApp.py.
+
+```py
+from pypulse.View import view
+from pypulse.Template import RenderTemplate, Redirect
+from pypulse.Controller import set_manual_bearer, authenticated
+
+
+@view(name="home", path_trigger="/")
+def home(request):
+    if not authenticated():
+       return Redirect("/login")
+    return RenderTemplate("index.html")
+
+
+@view(name="login", path_trigger="/login")
+def login(request):
+    token = "auth token"
+    set_manual_bearer(token)
+    if authenticated():
+       return Redirect("/")
+    return RenderTemplate("login.html")
+
+```
+
+- set_manual_bearer
+   - This function allows you to set an access token for the API.
+- authenticated
+   - This function enables you to verify your access to the API.
+
+### Username & Password 👤🔐
+The `LOGIN_URL` configuration is essential and should be set in YourApp.py. Optionally, you may configure `REGISTER_URL` and `LOGOUT_URL` based on the methods you are utilizing.
+
+```py
+from pypulse.View import view
+from pypulse.Template import RenderTemplate, Redirect
+from pypulse.Controller import authenticated, login, logout
+
+
+@view(name="home", path_trigger="/")
+def home(request):
+    if not authenticated():
+       return Redirect("/login")
+    return RenderTemplate("index.html")
+
+
+@view(name="login", path_trigger="/login")
+def login(request):
+    is_login = login('username', 'pass')
+    if is_login():
+       return Redirect("/")
+    return RenderTemplate("login.html")
+
+
+@view(name="logout", path_trigger="/logout")
+def logout(request):
+    if authenticated():
+        logout()
+    return Redirect("/login")
+```
