@@ -149,3 +149,75 @@ def logout(request):
         logout()
     return Redirect("/login")
 ```
+
+# Models 🚀
+Models serve as the interface for interacting with data.
+
+**Get Data from API**
+```py
+...
+from pypulse.Model import Model, String
+
+class Menu(Model):
+    name = String(max_length=100)
+    icon = String(max_length=255)
+
+    class Meta:
+        target = 'manage/menus/'
+
+
+@view(name="home", path_trigger="/")
+def home(request):
+    if not authenticated():
+       return Redirect("/login")
+
+    menus = Menu.view.all()
+    return RenderTemplate("index.html", {"menus": menus})
+...
+```
+
+**POST Data from API**
+```py
+...
+from pypulse.Model import Model, String
+
+class Menu(Model):
+    name = String(max_length=100)
+    icon = String(max_length=255)
+
+    class Meta:
+        target = 'manage/menus/'
+        method = "post"
+        body = None
+
+
+@view(name="home", path_trigger="/")
+def home(request):
+    if not authenticated():
+       return Redirect("/login")
+   
+    new_menu = {"name": "new", "ico": "new_ico"}
+    menus = Menu.body(new_menu)
+    menus = menus.view.all()
+
+    return RenderTemplate("index.html", {"menus": menus})
+...
+```
+
+### Model Meta 🔍
+- target
+   - Path to the method you are calling
+- method 
+   - By default, the method is set to 'get' but you have the flexibility to configure the appropriate method for the endpoint.
+- body
+   -  This is employed to transmit data to the API.
+
+### Model methods 🔧🔍
+- view
+   - all
+       - Retrieve all data without applying any filters.
+   - ***filter: 
+       - Retrieve data with filtering.
+  
+---
+*** : Not implemented.
