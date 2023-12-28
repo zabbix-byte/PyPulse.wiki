@@ -7,17 +7,14 @@ Base Project structure:
 ```sql
 project_name
 ├── baseapp
-│    ├── domain
-│    │   └── user.py
-│    └── views
-│        ├── base.js
-│        └── hacker.py
+│    ├── views
+│        └── base.py
 ├── static
-│   ├── home.py
-│   └── base.css
+│   ├── base.css
+│   └── base.js
 └── templates
-│   ├── home.py
-│   └── hacker.py
+│   ├── base.html
+│   └── index.html
 ├── project_name.py
 └── window_logo.ico
 ```
