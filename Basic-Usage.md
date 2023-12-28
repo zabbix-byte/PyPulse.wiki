@@ -7,7 +7,7 @@ Base Project structure:
 ```sql
 project_name
 ├── baseapp
-│    ├── views
+│    └── views
 │        └── base.py
 ├── static
 │   ├── base.css
