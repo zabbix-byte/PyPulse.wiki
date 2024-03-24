@@ -2,7 +2,8 @@
 
 Advanced functions for your window. More will be added in the future.
 
-# Border less 🪟
+# Title bar
+### Border less 🪟
 
 **This configuration allows for the elimination of the title bar from the window**
 ```python
@@ -13,7 +14,7 @@ APP_SETTINGS = {
 }
 ```
 
-# Title bar without maximize button
+### Title bar without maximize button
 
 ```python
 APP_SETTINGS = {
@@ -23,7 +24,7 @@ APP_SETTINGS = {
 }
 ```
 
-# Title bar without minimize button
+### Title bar without minimize button
 
 ```python
 APP_SETTINGS = {
