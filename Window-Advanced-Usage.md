@@ -13,3 +13,23 @@ APP_SETTINGS = {
 }
 ```
 
+# Title bar without maximize button
+
+```python
+APP_SETTINGS = {
+    ...
+    'titlebar_no_button_maximize': True,
+    ...
+}
+```
+
+# Title bar without minimize button
+
+```python
+APP_SETTINGS = {
+    ...
+    'titlebar_no_button_minimize': True,
+    ...
+}
+```
+
