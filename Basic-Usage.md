@@ -5,18 +5,18 @@ After creating your project, you'll encounter a file named "project_name.py." In
 
 Base Project structure:
 ```sql
-project_name
-├── baseapp
-│    └── views
-│        └── base.py
-├── static
-│   ├── base.css
-│   └── base.js
-└── templates
-│   ├── base.html
-│   └── index.html
-├── project_name.py
-└── window_logo.ico
+project_name/
+├── baseapp/
+│   └── views/
+│       └── base.py        # Lógica del controlador
+├── static/
+│   ├── base.css          # Estilos CSS
+│   └── base.js           # Lógica JavaScript
+├── templates/
+│   ├── base.html         # Plantilla base para la estructura de la página
+│   └── index.html        # Vista principal de la aplicación
+├── project_name.py       # Archivo principal de la aplicación PyPulse
+└── window_logo.ico        # Icono de la ventana (opcional)
 ```
 
 Example of setting file:
